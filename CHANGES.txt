@@ -1,3 +1,8 @@
+Version 1.1.64 (Build 2026113000)
+- Added Conversation item for scripted dialogs
+- Added glossary to speedreading item
+- Added a "Reading Passage" media prompt. The passage is shown in a box that scrolls, so the questions stay in view.
+
 Version 1.1.63 (Build 2026112000)
 - Added a "Can retry single items" activity setting. If on, the finish page has a Retry button for each item.
 - Fixed issue with the finish page showing a Reattempt button after the maximum number of attempts
