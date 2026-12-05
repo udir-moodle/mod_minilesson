@@ -641,7 +641,7 @@ class itemtype extends item {
             $parts = explode('|', $line, 2);
             if (utils::super_trim($parts[0]) === '' || utils::super_trim($parts[1] ?? '') === '') {
                 $error->col = self::GLOSSARY;
-                $error->message = get_string('error:glossaryline', $component, s(utils::super_trim($line)));
+                $error->message = get_string('error:glossaryline', $component, utils::super_trim($line));
                 return $error;
             }
         }
@@ -714,6 +714,25 @@ class itemtype extends item {
             . 'reading fluency. The passage must be EASY for the learners: below their level, with almost no unknown '
             . 'words, because the aim is to read faster, not to learn new language. For careful comprehension of a harder '
             . 'text, use multichoicequiz instead.';
+    }
+
+    /**
+     * Speed reading shows "text" as tips on its own introduction screen, not as the centred heading.
+     *
+     * @return bool
+     */
+    protected static function aigen_text_is_heading(): bool {
+        return false;
+    }
+
+    /**
+     * Speed reading uses the text block as its passage and its form offers no other media prompt
+     * but a picture, so the parent must not add "readingpassage" to its spec.
+     *
+     * @return bool
+     */
+    protected static function aigen_offers_text_blocks(): bool {
+        return false;
     }
 
     /**

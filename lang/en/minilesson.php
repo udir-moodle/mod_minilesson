@@ -904,6 +904,8 @@ $string['error:nogaps'] = 'No gaps found. Enclose the gap letters in square brac
 $string['error:needspipepair'] = 'Each line needs a pipe-separated pair, e.g. "Term|Definition"';
 $string['error:invalidyarn'] = 'The yarn script must start with a "title: Start" node, and every node needs "---" after its header and "===" after its body';
 $string['error:yarnproblems'] = 'The yarn script has problems that must be fixed: {$a}';
+$string['error:aigenstalled'] = 'The job stopped before it finished. Please run the template again.';
+$string['error:aigenunexpected'] = 'The items could not be generated because of an unexpected error: {$a}';
 $string['error:aigenitemsrejected'] = '{$a->failed} of {$a->total} items were rejected and not added to the lesson. {$a->messages}';
 $string['error:noh5ppackage'] = 'An H5P package file (.h5p) is required in the customfile1 file area';
 $string['error:invaliditemtype'] = 'Invalid item type';
@@ -1081,7 +1083,7 @@ $string['nopasting'] = "Disable copy/paste";
 $string['nopasting_desc'] = "Disable copy/paste into the text area. This is to prevent students from pasting in answers from elsewhere.";
 $string['attemptfor'] = 'Attempt: {$a}';
 $string['alternatestreaming'] = 'Enable alternate streaming';
-$string['alternatestreaming_details'] = 'Streams recorded audio for open transcription. Slightly slower then the default browser transcription and only works in English. On by default in mobile app on iOS.';
+$string['alternatestreaming_details'] = 'Streams recorded audio for open transcription. Slightly slower than the default browser transcription. On by default in mobile app on iOS.';
 $string['cloudpoodllserver'] = 'Cloud Poodll Server';
 $string['cloudpoodllserver_details'] = 'The server to use for Cloud Poodll. Only change this if Poodll has provided a different one.';
 $string['language'] = 'Language';
